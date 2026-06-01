@@ -1,0 +1,21 @@
+# Artefactos de compilación de .NET
+[Bb]in/
+[Oo]bj/
+*.user
+
+# Salidas de build / entregables (se regeneran con publish / Inno Setup)
+dist/
+
+# Logs y temporales
+*.log
+*.tmp
+
+# Carpetas de IDE
+.vs/
+.vscode/
+.idea/
+
+# Sincronización
+*~
+Thumbs.db
+desktop.ini
